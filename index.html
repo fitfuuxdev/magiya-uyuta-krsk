@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#E3B448;--fx2:#1B1B3A;--fx3:#F5EFE0}
+:root{--fx1:#E3B448;--fx2:#1B1B3A;--fx3:#F5EFE0;--v12-onfx:#111111}
 
 :root{--bg:#1B1B3A;--panel:#23234A;--gold:#E3B448;--cream:#F5EFE0;--mut:#A9A6C9;--line:rgba(245,239,224,.15);--disp:'Prata',Georgia,serif;--body:'Manrope',Arial,sans-serif;--mq-bg:#E3B448;--mq-fg:#1B1B3A}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -120,8 +120,9 @@ h1 em{font-style:italic;color:var(--gold)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.strip{grid-template-columns:1fr 1fr}.strip div{border-left:0;border-top:1px solid var(--line)}.strip div:first-child{border-top:0}.gal{grid-template-columns:1fr 1fr}.gt:nth-child(1){grid-column:span 2;grid-row:auto}.gt:nth-child(1) img{aspect-ratio:4/3;height:auto}.hero{padding-top:104px}}
 
 </style>
+<link rel="stylesheet" href="css/fx12.css?v=12">
 </head>
-<body>
+<body data-v12-decor="stars">
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -135,6 +136,7 @@ h1 em{font-style:italic;color:var(--gold)}
 
 <main id="top">
 <section class="hero">
+<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · улица 60 лет Октября, 111а</span>
@@ -147,6 +149,8 @@ h1 em{font-style:italic;color:var(--gold)}
       <img src="img/magiya-uyuta/hero-sm.webp" srcset="img/magiya-uyuta/hero-sm.webp 800w, img/magiya-uyuta/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="680" alt="Магия Уюта — мойка окон">
       <span class="hm-tag">5,0 · 1 оценка</span>
     </figure>
+    <figure class="v12-photo" aria-hidden="true"><img src="img/magiya-uyuta/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
+    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-magiya-uyuta" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-magiya-uyuta" startOffset="0">МАГИЯ УЮТА · КЛИНИНГ · 2ГИС 5,0 ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Уборка квартир</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>Мойка окон</span><i>✦</i><span>Ежедневно 08:00–23:00</span><i>✦</i><span>5,0 на 2ГИС · 1 оценка</span><i>✦</i><span>Уборка квартир</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>Мойка окон</span><i>✦</i><span>Ежедневно 08:00–23:00</span><i>✦</i><span>5,0 на 2ГИС · 1 оценка</span><i>✦</i></div><div class="fx-mq-g"><span>Уборка квартир</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>Мойка окон</span><i>✦</i><span>Ежедневно 08:00–23:00</span><i>✦</i><span>5,0 на 2ГИС · 1 оценка</span><i>✦</i><span>Уборка квартир</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>Мойка окон</span><i>✦</i><span>Ежедневно 08:00–23:00</span><i>✦</i><span>5,0 на 2ГИС · 1 оценка</span><i>✦</i></div></div></div>
   <div class="strip">
@@ -228,7 +232,11 @@ h1 em{font-style:italic;color:var(--gold)}
     <span>© <span data-year></span> «Магия Уюта» — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001115412745" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
+
+<div class="v12-word" aria-hidden="true">Магия уюта</div>
 </footer>
+
+<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 5,0</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+79027675042">Позвонить</a>
@@ -238,5 +246,6 @@ h1 em{font-style:italic;color:var(--gold)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания «Магия Уюта»","url":"https://fitfuuxdev.github.io/magiya-uyuta-krsk/","image":"https://fitfuuxdev.github.io/magiya-uyuta-krsk/img/magiya-uyuta/og.jpg","telephone":"+79027675042","address":{"@type":"PostalAddress","streetAddress":"улица 60 лет Октября, 111а","addressLocality":"Красноярск","postalCode":"660079","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"55.983603","longitude":"92.901305"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–вс 08:00–23:00"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Магия Уюта","item":"https://fitfuuxdev.github.io/magiya-uyuta-krsk/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
+<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
